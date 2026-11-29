@@ -1,0 +1,52 @@
+[
+ {
+  "name": "CPTSAcademy",
+  "desc": "",
+  "page": "https://github.com/CamiloFerreira/CPTSAcademy-releases",
+  "icon": "https://raw.githubusercontent.com/CamiloFerreira/CPTSAcademy-releases/HEAD/icon.png",
+  "version": "v0.2.0",
+  "date": "2026-11-29T01:34:55Z",
+  "apk": "https://github.com/CamiloFerreira/CPTSAcademy-releases/releases/download/v0.2.0/CPTSAcademy-0.2.0.apk",
+  "size": 1835529
+ },
+ {
+  "name": "pudilee",
+  "desc": "PudiLee: APK firmados y manifiesto de actualizaciones (sin código fuente)",
+  "page": "https://github.com/CamiloFerreira/pudilee-releases",
+  "icon": "https://raw.githubusercontent.com/CamiloFerreira/pudilee-releases/HEAD/icon.png",
+  "version": "v1.10.0",
+  "date": "2026-11-28T19:42:18Z",
+  "apk": "https://github.com/CamiloFerreira/pudilee-releases/releases/download/v1.10.0/pudilee-1.10.0.apk",
+  "size": 3434981
+ },
+ {
+  "name": "GuitarAcademy",
+  "desc": "Releases públicos (APK) de Guitar Academy",
+  "page": "https://github.com/CamiloFerreira/GuitarAcademy-releases",
+  "icon": "https://raw.githubusercontent.com/CamiloFerreira/GuitarAcademy-releases/HEAD/icon.png",
+  "version": "v1.4.2",
+  "date": "2026-11-28T18:22:08Z",
+  "apk": "https://github.com/CamiloFerreira/GuitarAcademy-releases/releases/download/v1.4.2/GuitarAcademy-1.4.2.apk",
+  "size": 2590583
+ },
+ {
+  "name": "pocketlens",
+  "desc": "Tu teléfono Android como webcam y micrófono para Linux y Windows (USB/Wi-Fi, H.264, auto-update)",
+  "page": "https://github.com/CamiloFerreira/pocketlens",
+  "icon": "https://raw.githubusercontent.com/CamiloFerreira/pocketlens/HEAD/icon.png",
+  "version": "v2.2.0",
+  "date": "2026-11-17T18:13:00Z",
+  "apk": "https://github.com/CamiloFerreira/pocketlens/releases/download/v2.2.0/PocketLens-2.2.0.apk",
+  "size": 71451
+ },
+ {
+  "name": "tankg-control-center",
+  "desc": "Descargas de Tank-G Control Center (Windows, Linux, Android): editor de presets para la M-VAVE Tank-G",
+  "page": "https://github.com/CamiloFerreira/tankg-control-center-releases",
+  "icon": "https://raw.githubusercontent.com/CamiloFerreira/tankg-control-center-releases/HEAD/icon.png",
+  "version": "v1.12.0",
+  "date": "2026-11-16T02:10:18Z",
+  "apk": "https://github.com/CamiloFerreira/tankg-control-center-releases/releases/download/v1.12.0/TankG-android.apk",
+  "size": 366386
+ }
+]

@@ -72,22 +72,32 @@ function render() {
     </article>`).join("") : '<div class="msg">Sin resultados.</div>';
 }
 
+async function fromLive() {
+  const repos = await gh(`/users/${USER}/repos?per_page=100&sort=pushed`);
+  const out = await Promise.all(repos.filter(r => !r.archived).map(async r => {
+    const rel = await gh(`/repos/${USER}/${r.name}/releases/latest`).catch(() => null);
+    const asset = rel?.assets?.find(a => a.name.toLowerCase().endsWith(".apk"));
+    if (!asset) return null;
+    return {
+      name: r.name.replace(/-releases$/i, ""), desc: r.description || "", page: r.html_url,
+      icon: `https://raw.githubusercontent.com/${USER}/${r.name}/HEAD/icon.png`,
+      version: rel.tag_name, date: rel.published_at,
+      apk: asset.browser_download_url, size: asset.size
+    };
+  }));
+  return out.filter(Boolean)
+    .filter((a, i, arr) => arr.findIndex(b => b.name.toLowerCase() === a.name.toLowerCase()) === i)
+    .sort((a, b) => new Date(b.date) - new Date(a.date));
+}
+
 (async () => {
   try {
-    const repos = await gh(`/users/${USER}/repos?per_page=100&sort=pushed`);
-    const out = await Promise.all(repos.filter(r => !r.archived).map(async r => {
-      const rel = await gh(`/repos/${USER}/${r.name}/releases/latest`).catch(() => null);
-      const asset = rel?.assets?.find(a => a.name.toLowerCase().endsWith(".apk"));
-      if (!asset) return null;
-      return {
-        name: r.name.replace(/-releases$/i, ""), desc: r.description || "", page: r.html_url,
-        icon: `https://raw.githubusercontent.com/${USER}/${r.name}/HEAD/icon.png`,
-        version: rel.tag_name, date: rel.published_at,
-        apk: asset.browser_download_url, size: asset.size
-      };
-    }));
-    apps = out.filter(Boolean).filter((a, i, arr) => arr.findIndex(b => b.name.toLowerCase() === a.name.toLowerCase()) === i)
-      .sort((a, b) => new Date(b.date) - new Date(a.date));
+    // apps.json lo regenera una GitHub Action cada 30 min; si falta, consulta la API directo
+    try {
+      const r = await fetch("apps.json", {cache: "no-cache"});
+      if (!r.ok) throw 0;
+      apps = await r.json();
+    } catch { apps = await fromLive(); }
     render();
   } catch (e) {
     $("#list").innerHTML = `<div class="msg">Error: ${esc(e.message)}</div>`;
