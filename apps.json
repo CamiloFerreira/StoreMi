@@ -4,9 +4,9 @@
   "desc": "PudiLee: APK firmados y manifiesto de actualizaciones (sin código fuente)",
   "page": "https://github.com/CamiloFerreira/pudilee-releases",
   "icon": "https://raw.githubusercontent.com/CamiloFerreira/pudilee-releases/HEAD/icon.png",
-  "version": "v1.12.0",
-  "date": "2026-11-29T03:57:39Z",
-  "apk": "https://github.com/CamiloFerreira/pudilee-releases/releases/download/v1.12.0/pudilee-1.12.0.apk",
+  "version": "v1.12.1",
+  "date": "2026-11-29T18:02:48Z",
+  "apk": "https://github.com/CamiloFerreira/pudilee-releases/releases/download/v1.12.1/pudilee-1.12.1.apk",
   "size": 3467873
  },
  {
@@ -14,10 +14,10 @@
   "desc": "PudiLee: APK firmados y manifiesto de actualizaciones (sin código fuente)",
   "page": "https://github.com/CamiloFerreira/pudilee-releases",
   "icon": "https://raw.githubusercontent.com/CamiloFerreira/pudilee-releases/HEAD/icon.png",
-  "version": "v1.12.0",
-  "date": "2026-11-29T03:57:39Z",
-  "apk": "https://github.com/CamiloFerreira/pudilee-releases/releases/download/v1.12.0/pudilee-padres-1.12.0.apk",
-  "size": 1983608
+  "version": "v1.12.1",
+  "date": "2026-11-29T18:02:48Z",
+  "apk": "https://github.com/CamiloFerreira/pudilee-releases/releases/download/v1.12.1/pudilee-padres-1.12.1.apk",
+  "size": 1999992
  },
  {
   "name": "CPTSAcademy",
