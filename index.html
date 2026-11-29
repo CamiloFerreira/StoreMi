@@ -103,16 +103,17 @@ async function fromLive() {
   const repos = await gh(`/users/${USER}/repos?per_page=100&sort=pushed`);
   const out = await Promise.all(repos.filter(r => !r.archived).map(async r => {
     const rel = await gh(`/repos/${USER}/${r.name}/releases/latest`).catch(() => null);
-    const asset = rel?.assets?.find(a => a.name.toLowerCase().endsWith(".apk"));
-    if (!asset) return null;
-    return {
-      name: r.name.replace(/-releases$/i, ""), desc: r.description || "", page: r.html_url,
+    const apks = (rel?.assets || []).filter(a => a.name.toLowerCase().endsWith(".apk"));
+    const base = r.name.replace(/-releases$/i, "");
+    return apks.map(asset => ({
+      name: apks.length === 1 ? base : (asset.name.slice(0, -4).replace(/[-_ ]?v?\d[\w.]*$/, "") || base),
+      desc: r.description || "", page: r.html_url,
       icon: `https://raw.githubusercontent.com/${USER}/${r.name}/HEAD/icon.png`,
       version: rel.tag_name, date: rel.published_at,
       apk: asset.browser_download_url, size: asset.size
-    };
+    }));
   }));
-  return out.filter(Boolean)
+  return out.flat()
     .filter((a, i, arr) => arr.findIndex(b => b.name.toLowerCase() === a.name.toLowerCase()) === i)
     .sort((a, b) => new Date(b.date) - new Date(a.date));
 }
