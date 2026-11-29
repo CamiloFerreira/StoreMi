@@ -2,7 +2,13 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2563eb">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <title>StoreMi</title>
 <style>
 :root{--bg:#f5f6f8;--card:#fff;--text:#1b1f24;--mute:#667085;--accent:#2563eb;--line:#e4e7ec}
@@ -24,26 +30,32 @@ main{max-width:900px;margin:auto;padding:8px 16px 40px;display:grid;gap:12px}
 .btn{background:var(--accent);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;font-weight:600;white-space:nowrap;font-size:.9rem}
 .btn small{display:block;font-weight:400;font-size:.7rem;opacity:.85;text-align:center}
 .msg{text-align:center;color:var(--mute);padding:30px 0}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding-top:max(28px,env(safe-area-inset-top))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#install{display:none;background:none;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:6px 12px;font:600 .8rem system-ui;cursor:pointer}
+.btn,#install{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.app:active{transform:scale(.99)}
 @media(max-width:600px){
-body{font-size:14px}
-header{padding:16px 12px 8px}
-h1{font-size:1.25rem}
-header p{font-size:.85rem;margin:2px 0 10px}
-#q{padding:8px 12px;font-size:14px}
-main{padding:6px 12px 24px;gap:8px}
+body{font-size:14px;-webkit-text-size-adjust:100%}
+header{padding:max(12px,env(safe-area-inset-top)) 12px 8px}
+h1{font-size:1.2rem}
+header p{font-size:.8rem;margin:2px 0 8px}
+#q{padding:9px 12px;font-size:16px}
+main{padding:6px 12px calc(20px + env(safe-area-inset-bottom));gap:8px}
 .app{gap:10px;padding:10px;border-radius:12px}
-.ico{width:40px;height:40px;border-radius:10px;font-size:1.1rem}
+.ico{width:44px;height:44px;border-radius:11px;font-size:1.1rem}
 .info h2{font-size:.95rem}
 .info p{font-size:.78rem}
 .meta{font-size:.7rem}
-.btn{padding:7px 12px;font-size:.8rem}
+.btn{padding:0 12px;min-height:40px;display:flex;flex-direction:column;justify-content:center;font-size:.8rem}
 .btn small{font-size:.62rem}
 }
+@media(max-width:340px){.ico{display:none}}
 </style>
 </head>
 <body>
 <header>
-  <h1>StoreMi</h1>
+  <div class="top"><h1>StoreMi</h1><button id="install" type="button">Instalar app</button></div>
   <p>Mis aplicaciones Android. Descarga el APK e instala.</p>
   <input id="q" type="search" placeholder="Buscar app…">
 </header>
@@ -118,6 +130,16 @@ async function fromLive() {
   }
 })();
 $("#q").addEventListener("input", render);
+
+// PWA
+let deferred;
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferred = e; $("#install").style.display = "block"; });
+$("#install").addEventListener("click", async () => {
+  if (!deferred) return;
+  deferred.prompt(); await deferred.userChoice; deferred = null; $("#install").style.display = "none";
+});
+addEventListener("appinstalled", () => { $("#install").style.display = "none"; });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
 </html>
