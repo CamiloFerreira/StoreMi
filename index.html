@@ -80,13 +80,14 @@ function render() {
       const asset = rel?.assets?.find(a => a.name.toLowerCase().endsWith(".apk"));
       if (!asset) return null;
       return {
-        name: r.name, desc: r.description || "", page: r.html_url,
+        name: r.name.replace(/-releases$/i, ""), desc: r.description || "", page: r.html_url,
         icon: `https://raw.githubusercontent.com/${USER}/${r.name}/HEAD/icon.png`,
         version: rel.tag_name, date: rel.published_at,
         apk: asset.browser_download_url, size: asset.size
       };
     }));
-    apps = out.filter(Boolean).sort((a, b) => new Date(b.date) - new Date(a.date));
+    apps = out.filter(Boolean).filter((a, i, arr) => arr.findIndex(b => b.name.toLowerCase() === a.name.toLowerCase()) === i)
+      .sort((a, b) => new Date(b.date) - new Date(a.date));
     render();
   } catch (e) {
     $("#list").innerHTML = `<div class="msg">Error: ${esc(e.message)}</div>`;
