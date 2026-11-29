@@ -1,23 +1,23 @@
 [
  {
-  "name": "CPTSAcademy",
-  "desc": "",
-  "page": "https://github.com/CamiloFerreira/CPTSAcademy-releases",
-  "icon": "https://raw.githubusercontent.com/CamiloFerreira/CPTSAcademy-releases/HEAD/icon.png",
-  "version": "v0.2.0",
-  "date": "2026-11-29T01:34:55Z",
-  "apk": "https://github.com/CamiloFerreira/CPTSAcademy-releases/releases/download/v0.2.0/CPTSAcademy-0.2.0.apk",
-  "size": 1835529
- },
- {
   "name": "pudilee",
   "desc": "PudiLee: APK firmados y manifiesto de actualizaciones (sin código fuente)",
   "page": "https://github.com/CamiloFerreira/pudilee-releases",
   "icon": "https://raw.githubusercontent.com/CamiloFerreira/pudilee-releases/HEAD/icon.png",
-  "version": "v1.10.0",
-  "date": "2026-11-28T19:42:18Z",
-  "apk": "https://github.com/CamiloFerreira/pudilee-releases/releases/download/v1.10.0/pudilee-1.10.0.apk",
-  "size": 3434981
+  "version": "v1.12.0",
+  "date": "2026-11-29T03:57:39Z",
+  "apk": "https://github.com/CamiloFerreira/pudilee-releases/releases/download/v1.12.0/pudilee-1.12.0.apk",
+  "size": 3467873
+ },
+ {
+  "name": "CPTSAcademy",
+  "desc": "",
+  "page": "https://github.com/CamiloFerreira/CPTSAcademy-releases",
+  "icon": "https://raw.githubusercontent.com/CamiloFerreira/CPTSAcademy-releases/HEAD/icon.png",
+  "version": "v0.4.2",
+  "date": "2026-11-29T02:16:11Z",
+  "apk": "https://github.com/CamiloFerreira/CPTSAcademy-releases/releases/download/v0.4.2/CPTSAcademy-0.4.2.apk",
+  "size": 1875849
  },
  {
   "name": "GuitarAcademy",
