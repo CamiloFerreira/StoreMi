@@ -19,7 +19,7 @@ header{padding:28px 16px 12px;max-width:900px;margin:auto}
 h1{margin:0;font-size:1.6rem}
 header p{margin:4px 0 14px;color:var(--mute)}
 #q{width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font:inherit}
-main{max-width:900px;margin:auto;padding:8px 16px 40px;display:grid;gap:12px}
+main{max-width:900px;margin:auto;padding:8px 16px 40px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 .app{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
 .ico{width:56px;height:56px;border-radius:14px;flex:none;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;font-size:1.5rem;overflow:hidden}
 .ico img{width:100%;height:100%;object-fit:cover}
@@ -34,6 +34,7 @@ header{position:sticky;top:0;z-index:5;background:var(--bg);padding-top:max(28px
 .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
 #install{display:none;background:none;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:6px 12px;font:600 .8rem system-ui;cursor:pointer}
 .btn,#install{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.app{min-width:0}
 .app:active{transform:scale(.99)}
 @media(max-width:600px){
 body{font-size:14px;-webkit-text-size-adjust:100%}
@@ -45,9 +46,9 @@ main{padding:6px 12px calc(20px + env(safe-area-inset-bottom));gap:8px}
 .app{gap:10px;padding:10px;border-radius:12px}
 .ico{width:44px;height:44px;border-radius:11px;font-size:1.1rem}
 .info h2{font-size:.95rem}
-.info p{font-size:.78rem}
+.info p{font-size:.78rem;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .meta{font-size:.7rem}
-.btn{padding:0 12px;min-height:40px;display:flex;flex-direction:column;justify-content:center;font-size:.8rem}
+.btn{flex:none;padding:0 12px;min-height:40px;display:flex;flex-direction:column;justify-content:center;font-size:.8rem}
 .btn small{font-size:.62rem}
 }
 @media(max-width:340px){.ico{display:none}}
