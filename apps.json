@@ -1,5 +1,25 @@
 [
  {
+  "name": "CPTSAcademy",
+  "desc": "",
+  "page": "https://github.com/CamiloFerreira/CPTSAcademy-releases",
+  "icon": "https://raw.githubusercontent.com/CamiloFerreira/CPTSAcademy-releases/HEAD/icon.png",
+  "version": "v0.4.4",
+  "date": "2026-11-29T22:36:39Z",
+  "apk": "https://github.com/CamiloFerreira/CPTSAcademy-releases/releases/download/v0.4.4/CPTSAcademy-0.4.4.apk",
+  "size": 1910725
+ },
+ {
+  "name": "GuitarAcademy",
+  "desc": "Releases públicos (APK) de Guitar Academy",
+  "page": "https://github.com/CamiloFerreira/GuitarAcademy-releases",
+  "icon": "https://raw.githubusercontent.com/CamiloFerreira/GuitarAcademy-releases/HEAD/icon.png",
+  "version": "v1.5.1",
+  "date": "2026-11-29T19:29:50Z",
+  "apk": "https://github.com/CamiloFerreira/GuitarAcademy-releases/releases/download/v1.5.1/GuitarAcademy-1.5.1.apk",
+  "size": 2613239
+ },
+ {
   "name": "pudilee",
   "desc": "PudiLee: APK firmados y manifiesto de actualizaciones (sin código fuente)",
   "page": "https://github.com/CamiloFerreira/pudilee-releases",
@@ -18,26 +38,6 @@
   "date": "2026-11-29T18:02:48Z",
   "apk": "https://github.com/CamiloFerreira/pudilee-releases/releases/download/v1.12.1/pudilee-padres-1.12.1.apk",
   "size": 1999992
- },
- {
-  "name": "CPTSAcademy",
-  "desc": "",
-  "page": "https://github.com/CamiloFerreira/CPTSAcademy-releases",
-  "icon": "https://raw.githubusercontent.com/CamiloFerreira/CPTSAcademy-releases/HEAD/icon.png",
-  "version": "v0.4.2",
-  "date": "2026-11-29T02:16:11Z",
-  "apk": "https://github.com/CamiloFerreira/CPTSAcademy-releases/releases/download/v0.4.2/CPTSAcademy-0.4.2.apk",
-  "size": 1875849
- },
- {
-  "name": "GuitarAcademy",
-  "desc": "Releases públicos (APK) de Guitar Academy",
-  "page": "https://github.com/CamiloFerreira/GuitarAcademy-releases",
-  "icon": "https://raw.githubusercontent.com/CamiloFerreira/GuitarAcademy-releases/HEAD/icon.png",
-  "version": "v1.4.2",
-  "date": "2026-11-28T18:22:08Z",
-  "apk": "https://github.com/CamiloFerreira/GuitarAcademy-releases/releases/download/v1.4.2/GuitarAcademy-1.4.2.apk",
-  "size": 2590583
  },
  {
   "name": "pocketlens",
