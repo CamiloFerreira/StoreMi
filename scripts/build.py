@@ -1,6 +1,6 @@
 import json, os, re, urllib.request, urllib.error
 
-USER = os.environ.get("STORE_USER", "CamiloFerreira")
+USER = os.environ.get("STORE_USER", "Dotngnix")
 TOKEN = os.environ.get("GITHUB_TOKEN")
 
 def gh(path):
