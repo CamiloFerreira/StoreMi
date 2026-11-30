@@ -1,62 +1,72 @@
 [
  {
+  "name": "HTB-CPTS-Study",
+  "desc": "HTB CPTS Study - Signed APK/AAB releases and update.json",
+  "page": "https://github.com/Dotngnix/HTB-CPTS-Study-releases",
+  "icon": "https://raw.githubusercontent.com/Dotngnix/HTB-CPTS-Study-releases/HEAD/icon.png",
+  "version": "v1.0.0",
+  "date": "2026-11-30T19:15:33Z",
+  "apk": "https://github.com/Dotngnix/HTB-CPTS-Study-releases/releases/download/v1.0.0/HTB-CPTS-Study-1.0.0.apk",
+  "size": 519224
+ },
+ {
   "name": "CPTSAcademy",
   "desc": "",
-  "page": "https://github.com/CamiloFerreira/CPTSAcademy-releases",
-  "icon": "https://raw.githubusercontent.com/CamiloFerreira/CPTSAcademy-releases/HEAD/icon.png",
+  "page": "https://github.com/Dotngnix/CPTSAcademy-releases",
+  "icon": "https://raw.githubusercontent.com/Dotngnix/CPTSAcademy-releases/HEAD/icon.png",
   "version": "v0.4.4",
   "date": "2026-11-29T22:36:39Z",
-  "apk": "https://github.com/CamiloFerreira/CPTSAcademy-releases/releases/download/v0.4.4/CPTSAcademy-0.4.4.apk",
+  "apk": "https://github.com/Dotngnix/CPTSAcademy-releases/releases/download/v0.4.4/CPTSAcademy-0.4.4.apk",
   "size": 1910725
  },
  {
   "name": "GuitarAcademy",
   "desc": "Releases públicos (APK) de Guitar Academy",
-  "page": "https://github.com/CamiloFerreira/GuitarAcademy-releases",
-  "icon": "https://raw.githubusercontent.com/CamiloFerreira/GuitarAcademy-releases/HEAD/icon.png",
+  "page": "https://github.com/Dotngnix/GuitarAcademy-releases",
+  "icon": "https://raw.githubusercontent.com/Dotngnix/GuitarAcademy-releases/HEAD/icon.png",
   "version": "v1.5.1",
   "date": "2026-11-29T19:29:50Z",
-  "apk": "https://github.com/CamiloFerreira/GuitarAcademy-releases/releases/download/v1.5.1/GuitarAcademy-1.5.1.apk",
+  "apk": "https://github.com/Dotngnix/GuitarAcademy-releases/releases/download/v1.5.1/GuitarAcademy-1.5.1.apk",
   "size": 2613239
  },
  {
   "name": "pudilee",
   "desc": "PudiLee: APK firmados y manifiesto de actualizaciones (sin código fuente)",
-  "page": "https://github.com/CamiloFerreira/pudilee-releases",
-  "icon": "https://raw.githubusercontent.com/CamiloFerreira/pudilee-releases/HEAD/icon.png",
+  "page": "https://github.com/Dotngnix/pudilee-releases",
+  "icon": "https://raw.githubusercontent.com/Dotngnix/pudilee-releases/HEAD/icon.png",
   "version": "v1.12.1",
   "date": "2026-11-29T18:02:48Z",
-  "apk": "https://github.com/CamiloFerreira/pudilee-releases/releases/download/v1.12.1/pudilee-1.12.1.apk",
+  "apk": "https://github.com/Dotngnix/pudilee-releases/releases/download/v1.12.1/pudilee-1.12.1.apk",
   "size": 3467873
  },
  {
   "name": "pudilee-padres",
   "desc": "PudiLee: APK firmados y manifiesto de actualizaciones (sin código fuente)",
-  "page": "https://github.com/CamiloFerreira/pudilee-releases",
-  "icon": "https://raw.githubusercontent.com/CamiloFerreira/pudilee-releases/HEAD/icon.png",
+  "page": "https://github.com/Dotngnix/pudilee-releases",
+  "icon": "https://raw.githubusercontent.com/Dotngnix/pudilee-releases/HEAD/icon.png",
   "version": "v1.12.1",
   "date": "2026-11-29T18:02:48Z",
-  "apk": "https://github.com/CamiloFerreira/pudilee-releases/releases/download/v1.12.1/pudilee-padres-1.12.1.apk",
+  "apk": "https://github.com/Dotngnix/pudilee-releases/releases/download/v1.12.1/pudilee-padres-1.12.1.apk",
   "size": 1999992
  },
  {
   "name": "pocketlens",
   "desc": "Tu teléfono Android como webcam y micrófono para Linux y Windows (USB/Wi-Fi, H.264, auto-update)",
-  "page": "https://github.com/CamiloFerreira/pocketlens",
-  "icon": "https://raw.githubusercontent.com/CamiloFerreira/pocketlens/HEAD/icon.png",
+  "page": "https://github.com/Dotngnix/pocketlens",
+  "icon": "https://raw.githubusercontent.com/Dotngnix/pocketlens/HEAD/icon.png",
   "version": "v2.2.0",
   "date": "2026-11-17T18:13:00Z",
-  "apk": "https://github.com/CamiloFerreira/pocketlens/releases/download/v2.2.0/PocketLens-2.2.0.apk",
+  "apk": "https://github.com/Dotngnix/pocketlens/releases/download/v2.2.0/PocketLens-2.2.0.apk",
   "size": 71451
  },
  {
   "name": "tankg-control-center",
   "desc": "Descargas de Tank-G Control Center (Windows, Linux, Android): editor de presets para la M-VAVE Tank-G",
-  "page": "https://github.com/CamiloFerreira/tankg-control-center-releases",
-  "icon": "https://raw.githubusercontent.com/CamiloFerreira/tankg-control-center-releases/HEAD/icon.png",
+  "page": "https://github.com/Dotngnix/tankg-control-center-releases",
+  "icon": "https://raw.githubusercontent.com/Dotngnix/tankg-control-center-releases/HEAD/icon.png",
   "version": "v1.12.0",
   "date": "2026-11-16T02:10:18Z",
-  "apk": "https://github.com/CamiloFerreira/tankg-control-center-releases/releases/download/v1.12.0/TankG-android.apk",
+  "apk": "https://github.com/Dotngnix/tankg-control-center-releases/releases/download/v1.12.0/TankG-android.apk",
   "size": 366386
  }
 ]
