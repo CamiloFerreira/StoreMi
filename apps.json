@@ -4,10 +4,10 @@
   "desc": "HTB CPTS Study - Signed APK/AAB releases and update.json",
   "page": "https://github.com/Dotngnix/HTB-CPTS-Study-releases",
   "icon": "https://raw.githubusercontent.com/Dotngnix/HTB-CPTS-Study-releases/HEAD/icon.png",
-  "version": "v1.0.0",
-  "date": "2026-11-30T19:15:33Z",
-  "apk": "https://github.com/Dotngnix/HTB-CPTS-Study-releases/releases/download/v1.0.0/HTB-CPTS-Study-1.0.0.apk",
-  "size": 519224
+  "version": "v1.0.1",
+  "date": "2026-11-30T20:00:12Z",
+  "apk": "https://github.com/Dotngnix/HTB-CPTS-Study-releases/releases/download/v1.0.1/HTB-CPTS-Study-1.0.1.apk",
+  "size": 1923800
  },
  {
   "name": "CPTSAcademy",
